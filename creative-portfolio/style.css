@@ -1,0 +1,177 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #334155
+  );
+
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+}
+
+/* HEADER */
+
+header{
+  padding: 25px;
+  background: rgba(255,255,255,0.1);
+
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+header h1{
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #38bdf8;
+}
+
+/* SECTIONS */
+
+section{
+  margin: 30px auto;
+  width: 85%;
+  max-width: 800px;
+
+  background: rgba(255,255,255,0.08);
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+  transition: 0.3s;
+}
+
+section:hover{
+  transform: translateY(-5px);
+}
+
+/* BUTTONS */
+
+button{
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    45deg,
+    #38bdf8,
+    #0ea5e9
+  );
+
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover{
+  transform: scale(1.05);
+
+  background: linear-gradient(
+    45deg,
+    #0ea5e9,
+    #0284c7
+  );
+}
+
+/* IMAGES */
+
+img{
+  width: 100%;
+  max-width: 500px;
+  height: 300px;
+
+  object-fit: cover;
+
+  border-radius: 15px;
+
+  margin-top: 15px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* INPUTS */
+
+input,
+textarea{
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+
+  border: none;
+  border-radius: 10px;
+
+  outline: none;
+
+  font-size: 16px;
+}
+
+textarea{
+  height: 120px;
+}
+
+/* TODO LIST */
+
+li{
+  list-style: none;
+
+  margin: 10px auto;
+
+  padding: 12px;
+
+  background: rgba(255,255,255,0.1);
+
+  border-radius: 10px;
+
+  width: 80%;
+}
+
+/* FORM MESSAGE */
+
+#formMessage{
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* DARK MODE */
+
+.dark-mode{
+  background: linear-gradient(
+    135deg,
+    #000000,
+    #111827,
+    #1f2937
+  );
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+  header h1{
+    font-size: 28px;
+  }
+
+  section{
+    width: 95%;
+  }
+
+  img{
+    height: 220px;
+  }
+}

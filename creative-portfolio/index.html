@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1 id="title">My Portfolio</h1>
+
+    <button id="darkModeBtn">
+      Toggle Dark Mode
+    </button>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Me</h2>
+
+    <p id="aboutText">
+      I am a web developer learning JavaScript.
+    </p>
+
+    <button id="changeTextBtn">
+      Change About Text
+    </button>
+  </section>
+
+  <!-- Image Slider -->
+  <section class="slider">
+    <h2>Image Gallery</h2>
+
+    <img id="sliderImage"
+      src="images/project1.jpg"
+      alt="Project Image">
+
+    <br><br>
+
+    <button id="prevBtn">Previous</button>
+    <button id="nextBtn">Next</button>
+  </section>
+
+  <!-- To-Do List -->
+  <section class="todo">
+    <h2>To-Do List</h2>
+
+    <input type="text"
+      id="taskInput"
+      placeholder="Enter task">
+
+    <button id="addTaskBtn">Add Task</button>
+
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact">
+    <h2>Contact Form</h2>
+
+    <form id="contactForm">
+
+      <input type="text"
+        id="name"
+        placeholder="Your Name">
+
+      <input type="email"
+        id="email"
+        placeholder="Your Email">
+
+      <textarea id="message"
+        placeholder="Your Message"></textarea>
+
+      <button type="submit">
+        Send Message
+      </button>
+
+    </form>
+
+    <p id="formMessage"></p>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
